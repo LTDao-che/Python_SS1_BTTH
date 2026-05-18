@@ -1,0 +1,25 @@
+import random
+
+print(" -- HỆ THỐNG TIEP NHẬN BỆNH NHÂN --- ")
+name_patient = input ( 'Nhập tên bệnh nhân: ')
+sex_patient = input('Nhập giới tính: ')
+birth_patient = int(input('Nhập năm sinh: '))
+phone_patient = input('Nhập số điện thoại: ')
+email_patient = input('Nhập email: ')
+symptom_first = input('Nhập triệu chứng ban đầu: ')
+cost = float(input('Mời bạn nhập chi phí khám: '))
+
+id_patient = 'BN' + str(birth_patient) + str(random.randint(100,999))
+
+print("\n----------------------------------------")
+print("              THẺ BỆNH NHÂN              ")
+print("----------------------------------------")
+print("Mã BN       :", id_patient)
+print("Tên         :", name_patient, type(name_patient))
+print("Giới tính   :", sex_patient, type(sex_patient))
+print("Năm sinh    :", birth_patient, type(birth_patient))
+print("Điện thoại  :", phone_patient, type(phone_patient))
+print("Email       :", email_patient, type(email_patient))
+print("Triệu chứng :", symptom_first, type(symptom_first))
+print("Chi phí     :", cost, "VND", type(cost))
+print("----------------------------------------")
